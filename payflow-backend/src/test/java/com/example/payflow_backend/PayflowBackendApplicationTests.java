@@ -1,4 +1,4 @@
-package com.payflow.payflow_backend;
+package com.example.payflow_backend;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
